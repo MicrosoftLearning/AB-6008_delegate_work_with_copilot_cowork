@@ -44,9 +44,8 @@ Before you can start this exercise, you will need to...
 1. Navigate to **Copilot** > **Cost management** on the left-hand side of the navigation menu.
 1. Select **Get Started**.
 1. In the pop-up window **Activate the default spending policy for your organization** mark the checkbox next to **Use Capacity Packs**.
-1. Under **Set the monthly spending limit for this policy**, ensure **Don't limit monthly spending** is selected.
-1. Turn on **Select the monthly spending limit for users (optional)** if it is not already on.
-1. In the field **Limit the number of credits that each user can spend per month. Maximum credit limit users can spend per month** put in **5,000**.
+1. Under **Set the monthly spending limit for this policy**, ensure **No limit** is selected.
+1. Under the field **Select the monthly spending limit for users** select **Limit the monthly spending per user** put in **5,000**.
 1. Select **Activate**.
 1. Close out of the pop-up window. 
 
@@ -55,38 +54,35 @@ Before you can start this exercise, you will need to...
 First, you need to ...
 
 1. In a new InPrivate window navigate to https://copilot.cloud.microsoft.com and login as Megan Bowen with the credentials provided. 
-1. Select the **Cowork** tab at the top left of the navigation menu to switch to Cowork.
-1. Select **+ New Task**. 
-1. In the chat box, select **+** > **Add work context**.
+1. In the middle of the page, on the chat box, ensure the **Cowork** tab is selected.
+1. Select **+**. 
+1. In the chat box, select **+** > **Add content**.
 1. Select the **Files** tab. 
 1. Select **Portfolio Status (current, post-decision).xlsx**.
-1. In the chat box, select the **+** button > **Add work context**.
+1. In the chat box, select the **+** button > **Add content**.
 1. Select the **Files** tab. 
 1. Select **Summit Evidence Pack (outline).docx**.
-1. In the chat box, select the **+** button > **Add work context**.
+1. In the chat box, select the **+** button > **Add content**.
 1. Select the **Files** tab. 
 1. Select **Beacon GA Hold - Decision Memo.docx**.
-1. In the chat box, select the **+** button > **Add work context**.
+1. In the chat box, select the **+** button > **Add content**.
 1. Select the **Emails** tab.
 1. Select **Your weekly PIM digest for Contoso (ID: d9d00af5-1ecb-468f-b6e1-f8cc726eb19)**.
-1. In the chat box, select the **+** button > **Add work context**.
-1. Select the **Emails** tab.
-1. Select **Passkeys by default and retirement of Microsoft-provided SMS and voice authentication**.
-1. In the chat box, select the **+** button > **Add work context**.
+1. In the chat box, select the **+** button > **Add content**.
 1. Select the **Emails** tab.
 1. Select **Microsoft Entra ID Protection Weekly Digest**.
-1. In the chat box, select the **+** button > **Add work context**.
+1. In the chat box, select the **+** button > **Add content**.
 1. Select the **Chats** tab.
 1. Select **Nestor, Patti**.
-1. In the chat box, select the **+** button > **Add work context**.
+1. In the chat box, select the **+** button > **Add content**.
 1. Select the **Chats** tab.
 1. Select **Allan, Diego, Isaiah**.
-1. In the chat box, select the **+** button > **Add work context**.
+1. In the chat box, select the **+** button > **Add content**.
 1. Select the **Chats** tab.
 1. Select **Alex, Allan, Diego**.
 1. In the prompt field, copy and paste the following prompt:
    Give me a read-only briefing of where things stand right now. Look at my selected emails, Teams chats, and my open tasks. Don’t send or change anything — just tell me what needs my attention, what I might have missed, and what’s coming up. Group it as “Needs a decision,” “FYI,” and “Upcoming".
-1.  Send the prompt by selecting the white circle with the black up-arrow in the bottom-right corner.
+1.  Send the prompt by selecting the black circle with the white up-arrow in the bottom-right corner.
 1. **Outcome:** Cowork should produce the following:
    
    - One chat briefing, organized into “Needs a decision,” “FYI,” and “Upcoming.”
@@ -99,10 +95,10 @@ First, you need to ...
 
 ## Task 2: Reconstruct Your Week
 
-1. Still as Megan Bower, select **+ New Task** at the left-hand side of the navigation menu. 
+1. Still as Megan Bower, select **+ New** at the left-hand side of the navigation menu. 
 1. In the prompt field, copy and paste the following prompt:
       Draft my weekly update for my manager. Reconstruct what I did this week from my sent email, completed tasks, the meetings I led, and my Teams threads. Structure it as Accomplished / Questions & where I need help / Looking ahead — and ground “Looking ahead” in my actual upcoming calendar and open tasks. Match my writing voice. Leave it as a draft for me to review — don’t send it.
-1. Send the prompt by selecting the white circle with the black up-arrow in the bottom-right corner.
+1. Send the prompt by selecting the black circle with the hite up-arrow in the bottom-right corner.
 1. **Outcome:** Cowork should produce the following:
 
     - Three sections are present and that each “Accomplished” item ties back to a real artifact, thread, or meeting.
@@ -119,10 +115,11 @@ First, you need to ...
 
 ## Task 3: Triage your Inbox
 
-1. Still as Megan Bower, select **+ New Task** at the left-hand side of the navigation menu.
+1. Still as Megan Bower, select **+ New** at the left-hand side of the navigation menu.
 1. In the prompt field, copy and paste the following prompt:
       Triage my inbox. Sort everything into “Waiting on me,” “FYI,” and “Can be delegated.” For each “Waiting on me” item, draft a contextual reply but hold it for my approval — don’t send anything. Create follow-up tasks for anything that needs tracking.
-1. Send the prompt by selecting the white circle with the black up-arrow in the bottom-right corner.
+1. Send the prompt by selecting the black circle with the white up-arrow in the bottom-right corner.
+1. Cowork may display several message which says **Flag email?**, select **cancel** on all of them when prompted.
 1. **Outcome:** Cowork should produce the following:
    
     -  A response with your inbox sorted into different buckets.
@@ -137,30 +134,28 @@ First, you need to ...
    > **Note**: Cowork may not respond with this step. If not, proceed to the next step.
 1. Select **Schedule**.
 1. **Outcome:** Cowork should produce a response like "Done! I'll triage your inbox every weekday (Mon–Fri) at 8 AM Pacific".
-   > **Note**: Cowork may respond with a different variation of the above response. This is expected. 
+   > **Note**: Cowork may respond with a different variation of the above response. This is expected.
+1. Log out of the as Megan from this browser and close out the window. 
 
 ## Task 4: Create a Meeting-to-Momentum Loop
 
 1. In a new InPrivate window navigate to https://copilot.cloud.microsoft.com and login as **Joni Sherman** with the credentials provided.
    > **Note**: If you are still logged in as Megan Bowen, ensure you logout as Megan before opening a new InPrivate window and logging in as Joni Sherman. 
-1. Select the **Cowork** tab at the top left of the navigation menu.
-1. Select **+ New Task**.
+1. In the middle of the page, on the chat box, ensure the **Cowork** tab is selected.
 1. In the chat box, type in the following prompt:
    For the Summit Evidence, pull the recaps and open action items from the recent instances, keep a running decision log, and draft the agenda for the next meeting from the unfinished items and prior decisions. Save the log and the agenda to my files.
-1. Send the prompt by selecting the white circle with the black up-arrow in the bottom-right corner.
+1. Send the prompt by selecting the black circle with the white up-arrow in the bottom-right corner.
 1. **Outcome:** Cowork should produce the following:
-
-    - A decision-log doc (or a running log) and a next-agenda doc are saved to files.
-   
-    - The agenda reflects unfinished items and prior decisions.
+- A decision-log doc (or a running log) and a next-agenda doc are saved to files.
+- The agenda reflects unfinished items and prior decisions.
 > **Note**: You may get a response from Cowork notifying you that there is no Teams transcript or recording regarding the five Summit evidence meetings. This is expected behavior.  
 
 ## Task 5: Get updated information from within your organization
 
-1. Still as Joni Sherman, select **+ New Task** at the left-hand side of the navigation menu.
+1. Still as Joni Sherman, select **+** at the left-hand side of the navigation menu.
 1. In the prompt field, copy and paste the following prompt:
    I’ve been out for two weeks. Catch me up: what decisions were made, which threads moved, and what tasks came due while I was away. Build me a prioritized re-entry plan for my first day back, and draft catch-up replies for the threads that need me — hold them for my review.
-1. Send the prompt by selecting the white circle with the black up-arrow in the bottom-right corner.
+1. Send the prompt by selecting the black circle with the white up-arrow in the bottom-right corner.
 1. **Outcome:** Cowork should produce the following:
    
     - A recap covering decisions, moved threads, and due tasks.
@@ -172,25 +167,25 @@ First, you need to ...
 
 ## Task 6: Create a Project Dashboard
 
-1. Still as Joni Sherman, select **+ New Task** at the left-hand side of the navigation menu.
+1. Still as Joni Sherman, select **+** at the left-hand side of the navigation menu.
 1. In the prompt field, copy and paste the following prompt:
   Build me a project status dashboard across my active projects. For each one, pull the status from the relevant threads, files, and task lists, and lay it out as a table: Project / Status (Red-Amber-Green) / Blockers / Next milestone / Owner. Save it to my files.
-1.  Send the prompt by selecting the white circle with the black up-arrow in the bottom-right corner.
+1.  Send the prompt by selecting the black circle with the white up-arrow in the bottom-right corner.
 1. **Outcome:** Cowork should produce the following:
    
     - A saved five-column RAG status table across the active projects.
       
     -  Each status is backed by real threads, files, or tasks.
+1. Log out as Joni and close the browser. 
 
  ## Task 7: Create a Project Status Update on a Specific Topic
 
 1. In a new InPrivate window navigate to https://copilot.cloud.microsoft.com and login as **Alex Wilbur** with the credentials provided.
     > **Note**: If you are still logged in as Joni Sherman, ensure you logout as Joni before opening a new InPrivate window and logging in as Alex Wilbur. 
-1. Select the **Cowork** tab at the top left of the navigation menu.
-1. Select **+ New Task**.
+1. In the middle of the page, on the chat box, ensure the **Cowork** tab is selected.
 1. In the prompt field, copy and paste the following prompt:
    Pull the source material for the Atlas Launch from my email, Teams, and files. Analyze the numbers in Excel, build a short PowerPoint readout of the findings, and export a one-page PDF brief. Save all three to my files.
-1. Send the prompt by selecting the white circle with the black up-arrow in the bottom-right corner.
+1. Send the prompt by selecting the black circle with the white up-arrow in the bottom-right corner.
 1. **Outcome:** Cowork should produce the following:
    
     - Three artifacts saved: Excel + PowerPoint + PDF.
@@ -210,35 +205,38 @@ First, you need to ...
 
 ## Task 8: Build-Your-Own Skill Challenges
 
-1. In a new InPrivate window navigate to https://copilot.cloud.microsoft.com and login as **Alex Wilbur** with the credentials provided. 
-1. Select the **Cowork** tab at the top left of the navigation menu.
-1. Select **+ New Task**.
+1. Still s Alex Wilbur, select **+ New** in the top left hand navigation menu.
 1. In the prompt field, copy and paste the following prompt:
   I'd like to build a skill that writes my status update regarding the Atlas Launch. 
-1. Send the prompt by selecting the white circle with the black up-arrow in the bottom-right corner.
+1. Send the prompt by selecting the black circle with the white up-arrow in the bottom-right corner.
 1. Work through the guided builder’s questions and save the skill to your library.
      > **Note**: Cowork may or may not ask guided questions prior to an output. If no builder questions are asked, proceed to the next task.
 1. **Outcome:** Cowork should create and have the skill saved. The name of the skill may be similar to **atlas-launch-status**.
 
 ### Task 8.1: Trigger the Saved Skill
 
-1. Select **+ New Task** at the top left of the navigation menu.
+1. Select **+ New** at the top left of the navigation menu.
 1. In the prompt field, copy and paste the following prompt:
    Write my Atlas status update for the weekly sync
-1. Send the prompt by selecting the white circle with the black up-arrow in the bottom-right corner.
+1. Send the prompt by selecting the black circle with the white up-arrow in the bottom-right corner.
+1. Cowork may respond with the following: I couldn't find any new Atlas Launch activity from Oct 26 to Nov 2. Your calendar shows only the daily Atlas Standups, with no notes or recordings. The latest Atlas emails and files are from Sept 29 to Oct 5. How should I write the update? Select **Widen to 30+ days**. Select **Submit**.
 1. **Outcome:** Cowork should respond with a project status regarding the Atlas Launch. 
 
 ## Clean up
 
+1. Sign out of all accounts and close all browsers.
 1. In a new InPrivate window navigate to https://copilot.cloud.microsoft.com and login as Megan Bowen with the credentials provided. 
-1. Select the **Cowork** tab at the top left of the navigation menu to switch to Cowork.
-1. Navigate to **My Tasks** in the left hand navigation menu.
-1. Next to **Weekly manager update -- draft only** > select the **...** button > Select **Delete task** > Select **Delete task** again.
-1. Next to **Weekly inbox triage** > select the **...** button > Select **Delete task** > Select **Delete task** again.
+1. Navigate to **Recent** in the left hand navigation menu.
+1. Select the first item which should be labeled something similar to **Inbox Triage with Reply Draft**.
+1. Under **Scheduled task**,  next to **Weekly inbox triage** > select the **...** button > Select **Delete** > Select **Delete** again.
+1. Navigate to **Recent** in the left hand navigation menu.
+1. Select the second item which should be labeled something similar to **Weekly manager update Draft**.
+1. Under **Scheduled task**,  next to **Weekly manager update draft** > select the **...** button > Select **Delete** > Select **Delete** again.
+1. Sign out as Megan and close out all browsers.
 1. In a new InPrivate window navigate to https://copilot.cloud.microsoft.com and login as Alex Wilbur with the credentials provided. 
-1. Select the **Cowork** tab at the top left of the navigation menu to switch to Cowork.
-1. Navigate to **My Tasks** in the left hand navigation menu.
-1. Next to **Monthly Atlas Launch read-out** > select the **...** button > Select **Delete task** > Select **Delete task** again.
+1. Navigate to **Recent** in the left hand navigation menu.
+1. Select the third item which should be labeled something similar to **Atlast Launch Source and Readout**.
+1. Under **Scheduled task**,  next to **Atlas Launch monthly read-out** > select the **...** button > Select **Delete** > Select **Delete** again.
 1. Now that you've finished the exercise, you should sign out of all accounts and close out of all browsers.
 
 END OF LAB.
